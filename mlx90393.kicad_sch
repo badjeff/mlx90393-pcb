@@ -1853,6 +1853,16 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C5371633"
+			(at 141.986 119.888 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.0mm"
 			(at 142.24 119.888 0)
 			(effects
@@ -2337,7 +2347,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1525"
 			(at 170.18 95.25 0)
 			(effects
 				(font
@@ -2627,7 +2637,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1525"
 			(at 182.88 95.25 0)
 			(effects
 				(font

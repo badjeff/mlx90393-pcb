@@ -196,7 +196,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1525"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -564,7 +564,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1525"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -935,6 +935,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6ca367e3-3542-4116-9d99-bd0520c85428")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5371633"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2872899-6e98-4469-8e4c-e76c8734a24c")
 			(effects
 				(font
 					(size 1 1)
